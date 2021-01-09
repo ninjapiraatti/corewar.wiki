@@ -15,6 +15,7 @@ _Instructions in .s files:_
 -whitespaces are ignored
 -“One line - one statement”
 -ALWAYS end with a newline \n  
+  
 **LABELS:**
 	-can only contain chars found in LABEL_CHARS  
 	-must be followed by ‘:’   
