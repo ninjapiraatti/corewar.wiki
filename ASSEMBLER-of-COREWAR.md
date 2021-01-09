@@ -14,24 +14,24 @@ _Instructions in .s files:_
 
 -whitespaces are ignored
 -“One line - one statement”
--ALWAYS end with a newline \n
+-ALWAYS end with a newline \n  
 **LABELS:**
-	-can only contain chars found in LABEL_CHARS
-	-must be followed by ‘:’
-	-indicates the statement that follows immediately after
-	-labels make it easier to jump in memory, indicating the spot where we want to 		jump to
+	-can only contain chars found in LABEL_CHARS  
+	-must be followed by ‘:’   
+	-indicates the statement that follows immediately after  
+	-labels make it easier to jump in memory, indicating the spot where we want to jump to 
+  
+  
+-T_REG can store any data, size 4 bytes  
+-number of these limited by REG_NUMBER (16) (r1, r2...r16)   
+	All registries except r1 will be initialized to 0. r1 will contain the champion’s number preceded with a ‘-’ sign.  
 
-
--T_REG can store any data, size 4 bytes
--number of these limited by REG_NUMBER (16) (r1, r2...r16)
-	All registries except r1 will be initialized to 0. r1 will contain the champion’s number preceded with a ‘-’ sign.
-
--T_DIR (direct argument) consists of the DIRECT_CHAR (%) + a number or a label (in this case preceded with ‘:’) 
-
--T_IND either a number, then just the number itself, or a label, in which case :label (ld 5, r7)(ld :loop, r7)
-
-
-_Statements:_
+-T_DIR (direct argument) consists of the DIRECT_CHAR (%) + a number or a label (in this case preceded with ‘:’)  
+ 
+-T_IND either a number, then just the number itself, or a label, in which case :label (ld 5, r7)(ld :loop, r7)  
+  
+  
+_Statements:_  
 -can take 1 to 3 arguments, which are separated by a comma ‘,’
 -specific set of 16 statements (for ex. live, add, zjmp)
 -can be affected by cycles, meaning that they won’t be performed until a certain amount of cycles has been cycled through
