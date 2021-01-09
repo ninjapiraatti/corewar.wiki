@@ -21,13 +21,13 @@
 -indicates the statement that follows immediately after  
 -labels make it easier to jump in memory, indicating the spot where we want to jump to 
   
-**Types**
--T_REG can store any data, size 4 bytes  
+**TYPES**  
+-**T_REG** can store any data, size 4 bytes  
 -number of these limited by REG_NUMBER (16) (r1, r2...r16)   
 -All registries except r1 will be initialized to 0. r1 will contain the champion’s number preceded with a ‘-’ sign.  
   
--T_DIR (direct argument) consists of the DIRECT_CHAR (%) + a number or a label (in this case preceded with ‘:’)  
--T_IND either a number, then just the number itself, or a label, in which case :label (ld 5, r7)(ld :loop, r7)  
+-**T_DIR** (direct argument) consists of the DIRECT_CHAR (%) + a number or a label (in this case preceded with ‘:’)  
+-**T_IND** either a number, then just the number itself, or a label, in which case :label (ld 5, r7)(ld :loop, r7)  
   
   
 _Statements:_  
