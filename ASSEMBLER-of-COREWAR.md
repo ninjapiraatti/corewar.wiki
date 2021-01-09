@@ -32,6 +32,8 @@
 -specific set of 16 statements (for ex. live, add, zjmp)  
 -can be affected by cycles, meaning that they won’t be performed until a certain amount of cycles has been cycled through  
  
+_List of the different statements:_
+  
 **live** (1) (cycles 10)  
 -checks that the carriage, which performs the live statement, is alive  
 ->if the argument value matches the champion’s player number (preceded by ‘-’), the player is alive  
