@@ -10,13 +10,13 @@
 -COMMENT_CMD_STRING **.comment** -statement, COMMENT_LENGTH (2048 char)  
 -Any other statements starting with ‘.’ should be considered errors  
 
-**_Instructions in .s files:_**
--whitespaces are ignored
--“One line - one statement”
+**_Instructions in .s files:_**   
+-whitespaces are ignored  
+-“One line - one statement”  
 -ALWAYS end with a newline \n  
   
 **LABELS:**
-	-can only contain chars found in LABEL_CHARS  
+        -can only contain chars found in LABEL_CHARS  
 	-must be followed by ‘:’   
 	-indicates the statement that follows immediately after  
 	-labels make it easier to jump in memory, indicating the spot where we want to jump to 
