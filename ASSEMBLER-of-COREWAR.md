@@ -2,13 +2,6 @@
   
   
 ### **ASSEMBLER’S understanding of champion (.s) files**  
-  
-  
-**_Statements in champion files (.s):_**  
--Comments start with ‘#’ or ‘;’  
--NAME_CMD_STRING **.name** -statement: no more than PROG_NAME_LENGTH (128 char), can also be empty “”  
--COMMENT_CMD_STRING **.comment** -statement, COMMENT_LENGTH (2048 char)  
--Any other statements starting with ‘.’ should be considered errors  
 
 **_Instructions in .s files:_**   
 -whitespaces are ignored  
@@ -30,7 +23,11 @@
 -**T_IND** either a number, then just the number itself, or a label, in which case :label (ld 5, r7)(ld :loop, r7)  
   
   
-_Statements:_  
+**_Statements in champion files (.s):_**  
+-Comments start with ‘#’ or ‘;’  
+-NAME_CMD_STRING **.name** -statement: no more than PROG_NAME_LENGTH (128 char), can also be empty “”  
+-COMMENT_CMD_STRING **.comment** -statement, COMMENT_LENGTH (2048 char)  
+-Any other statements starting with ‘.’ should be considered errors  
 -can take 1 to 3 arguments, which are separated by a comma ‘,’  
 -specific set of 16 statements (for ex. live, add, zjmp)  
 -can be affected by cycles, meaning that they won’t be performed until a certain amount of cycles has been cycled through  
