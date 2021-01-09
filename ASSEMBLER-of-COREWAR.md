@@ -6,8 +6,8 @@
   
 **_Statements in champion files (.s):_**  
 -Comments start with ‘#’ or ‘;’  
--NAME_CMD_STRING .name -statement: no more than PROG_NAME_LENGTH (128 char), can also be empty “”  
--COMMENT_CMD_STRING .comment -statement, COMMENT_LENGTH (2048 char)  
+-NAME_CMD_STRING **.name** -statement: no more than PROG_NAME_LENGTH (128 char), can also be empty “”  
+-COMMENT_CMD_STRING **.comment** -statement, COMMENT_LENGTH (2048 char)  
 -Any other statements starting with ‘.’ should be considered errors  
 
 **_Instructions in .s files:_**
