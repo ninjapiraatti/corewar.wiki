@@ -1,6 +1,6 @@
-**Summary of the Assembler chapter of AVOCADOHOOMAN/42-Corewar**
+# **Summary of the Assembler chapter of AVOCADOHOOMAN/42-Corewar**
   
-ASSEMBLER’S understanding of champion (.s) files  
+**ASSEMBLER’S understanding of champion (.s) files**  
   
 _Statements in champion files (.s):_  
   
