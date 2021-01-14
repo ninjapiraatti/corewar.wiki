@@ -1,4 +1,6 @@
-# Summary of the wikipedia page about lexical analysis: https://en.wikipedia.org/wiki/Lexical_analysis
+### Lexical analysis
+
+Summary of the wikipedia page about lexical analysis: https://en.wikipedia.org/wiki/Lexical_analysis
 
 * **lexical analysis** - process of converting a sequence of characters into a sequence of tokens
 * **token** - a string with an assigned and identified meaning
