@@ -1,4 +1,4 @@
-Summary of the wikipedia page about lexical analysis: https://en.wikipedia.org/wiki/Lexical_analysis
+### # Summary of the wikipedia page about lexical analysis: https://en.wikipedia.org/wiki/Lexical_analysis
 
 * **lexical analysis** - process of converting a sequence of characters into a sequence of tokens
 * **token** - a string with an assigned and identified meaning
@@ -31,3 +31,15 @@ Summary of the wikipedia page about lexical analysis: https://en.wikipedia.org/w
     * categories are used for post-processing of the tokens either by the parser or by other functions in the program
     * lexical analyser reads a stream of characters, identifies the lexemes in the stream and categorises them into tokens (= tokenising)
     * tokenising is followed by parsing, and then the interpreted data may be loaded into data structures
+
+### token categories
+
+* name
+* comment
+* executable code
+    * LABEL
+    * INSTRUCTION
+    * REGISTER
+    * DIRECT LABEL
+    * DIRECT
+    * SEPARATOR
