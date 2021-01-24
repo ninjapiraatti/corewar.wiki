@@ -1,5 +1,5 @@
-# VM - Summary of the virtual machine chapter of Corewar Cookbook
-		## (avocadohooman - 42 Corewar Wiki)
+## VM - Summary of the virtual machine chapter of Corewar Cookbook
+		(avocadohooman - 42 Corewar Wiki)
 
 -The program is called corewar and takes three champions (.cor files) as arguments  
 -arguments can even be the same champion 3 times, the VM will distinguish them as Player 1, Player 2 and Player 3
